@@ -1,0 +1,10 @@
+body {
+    background-color: #e6c85c;
+}
+
+.container-background {
+    background-color: rgb(237, 167, 167);
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+}
